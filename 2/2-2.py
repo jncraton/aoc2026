@@ -14,7 +14,7 @@ def get_distance(cur, target):
 
 program = open("input.txt").read()
 
-ops = list(program)
+ops = list(program.strip())
 
 ops.sort(key=lambda op: "rvbgyo".find(op))
 
