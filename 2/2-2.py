@@ -16,7 +16,7 @@ program = open("input.txt").read()
 
 ops = list(program)
 
-ops.sort(key=lambda op: waypoints.find(op))
+ops.sort(key=lambda op: "rvbgyo".find(op))
 
 distance = 0
 current = "r"
